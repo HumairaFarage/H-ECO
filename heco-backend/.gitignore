@@ -1,0 +1,6 @@
+.env
+node_modules/
+uploads/
+.DS_Store
+*-firebase-adminsdk-*.json
+resultado-testes-api.json

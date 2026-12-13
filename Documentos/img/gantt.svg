@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 686 340" font-family="Plex, 'IBM Plex Sans', sans-serif">
+<rect x="242" y="36" width="31" height="264" fill="#fff"/>
+<text x="257.5" y="28" text-anchor="middle" font-size="9" fill="#56655C">S1</text>
+<rect x="273" y="36" width="31" height="264" fill="#F6F7F3"/>
+<text x="288.5" y="28" text-anchor="middle" font-size="9" fill="#56655C">S2</text>
+<rect x="304" y="36" width="31" height="264" fill="#fff"/>
+<text x="319.5" y="28" text-anchor="middle" font-size="9" fill="#56655C">S3</text>
+<rect x="335" y="36" width="31" height="264" fill="#F6F7F3"/>
+<text x="350.5" y="28" text-anchor="middle" font-size="9" fill="#56655C">S4</text>
+<rect x="366" y="36" width="31" height="264" fill="#fff"/>
+<text x="381.5" y="28" text-anchor="middle" font-size="9" fill="#56655C">S5</text>
+<rect x="397" y="36" width="31" height="264" fill="#F6F7F3"/>
+<text x="412.5" y="28" text-anchor="middle" font-size="9" fill="#56655C">S6</text>
+<rect x="428" y="36" width="31" height="264" fill="#fff"/>
+<text x="443.5" y="28" text-anchor="middle" font-size="9" fill="#56655C">S7</text>
+<rect x="459" y="36" width="31" height="264" fill="#F6F7F3"/>
+<text x="474.5" y="28" text-anchor="middle" font-size="9" fill="#56655C">S8</text>
+<rect x="490" y="36" width="31" height="264" fill="#fff"/>
+<text x="505.5" y="28" text-anchor="middle" font-size="9" fill="#56655C">S9</text>
+<rect x="521" y="36" width="31" height="264" fill="#F6F7F3"/>
+<text x="536.5" y="28" text-anchor="middle" font-size="9" fill="#56655C">S10</text>
+<rect x="552" y="36" width="31" height="264" fill="#fff"/>
+<text x="567.5" y="28" text-anchor="middle" font-size="9" fill="#56655C">S11</text>
+<rect x="583" y="36" width="31" height="264" fill="#F6F7F3"/>
+<text x="598.5" y="28" text-anchor="middle" font-size="9" fill="#56655C">S12</text>
+<rect x="614" y="36" width="31" height="264" fill="#fff"/>
+<text x="629.5" y="28" text-anchor="middle" font-size="9" fill="#56655C">S13</text>
+<rect x="645" y="36" width="31" height="264" fill="#F6F7F3"/>
+<text x="660.5" y="28" text-anchor="middle" font-size="9" fill="#56655C">S14</text>
+<text x="232" y="56" text-anchor="end" font-size="9.6" fill="#16231C">Contexto, pesquisa documental e requisitos</text>
+<rect x="244" y="44" width="120" height="8" rx="4" fill="#CFE0D5"/>
+<rect x="244" y="53" width="120" height="9" rx="4.5" fill="#1F5A44"/>
+<text x="232" y="82" text-anchor="end" font-size="9.6" fill="#16231C">Mockups no Figma (iteração 1)</text>
+<rect x="306" y="70" width="58" height="8" rx="4" fill="#CFE0D5"/>
+<rect x="306" y="79" width="182" height="9" rx="4.5" fill="#1F5A44"/>
+<text x="232" y="108" text-anchor="end" font-size="9.6" fill="#16231C">Base de dados v1 (create, populate, queries)</text>
+<rect x="368" y="96" width="151" height="8" rx="4" fill="#CFE0D5"/>
+<rect x="368" y="105" width="151" height="9" rx="4.5" fill="#1F5A44"/>
+<text x="232" y="134" text-anchor="end" font-size="9.6" fill="#16231C">App: estrutura, tema, login e navegação</text>
+<rect x="368" y="122" width="151" height="8" rx="4" fill="#CFE0D5"/>
+<rect x="399" y="131" width="151" height="9" rx="4.5" fill="#1F5A44"/>
+<text x="232" y="160" text-anchor="end" font-size="9.6" fill="#16231C">API REST e ligação da app à API</text>
+<rect x="368" y="148" width="151" height="8" rx="4" fill="#CFE0D5"/>
+<rect x="492" y="157" width="89" height="9" rx="4.5" fill="#1F5A44"/>
+<text x="232" y="186" text-anchor="end" font-size="9.6" fill="#16231C">Base de dados v2 (heco, Moscavide)</text>
+<rect x="523" y="174" width="89" height="8" rx="4" fill="#CFE0D5"/>
+<rect x="523" y="183" width="27" height="9" rx="4.5" fill="#1F5A44"/>
+<text x="232" y="212" text-anchor="end" font-size="9.6" fill="#16231C">Pesquisa UX e avaliação heurística</text>
+<rect x="523" y="200" width="27" height="8" rx="4" fill="#CFE0D5"/>
+<rect x="554" y="209" width="58" height="9" rx="4.5" fill="#1F5A44"/>
+<text x="232" y="238" text-anchor="end" font-size="9.6" fill="#16231C">Protótipo Hi-Fi e testes de usabilidade</text>
+<rect x="616" y="226" width="27" height="8" rx="4" fill="#CFE0D5"/>
+<rect x="585" y="235" width="89" height="9" rx="4.5" fill="#1F5A44"/>
+<text x="232" y="264" text-anchor="end" font-size="9.6" fill="#16231C">Previsão de enchimento (Mat. Discreta)</text>
+<rect x="554" y="252" width="58" height="8" rx="4" fill="#CFE0D5"/>
+<rect x="647" y="261" width="27" height="9" rx="4.5" fill="#1F5A44"/>
+<text x="642" y="269" text-anchor="end" font-size="8.5" fill="#1F5A44" font-weight="600">dados simulados</text>
+<text x="232" y="290" text-anchor="end" font-size="9.6" fill="#16231C">Relatório final, vídeo, poster e Entrega 3</text>
+<rect x="616" y="278" width="58" height="8" rx="4" fill="#CFE0D5"/>
+<rect x="647" y="287" width="27" height="9" rx="4.5" fill="#1F5A44"/>
+<line x1="365" y1="36" x2="365" y2="300" stroke="#C2453F" stroke-width="1.5" stroke-dasharray="3 2"/>
+<text x="362" y="18" text-anchor="end" font-size="8.5" fill="#A1302B" font-weight="700">E1</text>
+<line x1="520" y1="36" x2="520" y2="300" stroke="#C2453F" stroke-width="1.5" stroke-dasharray="3 2"/>
+<text x="517" y="18" text-anchor="end" font-size="8.5" fill="#A1302B" font-weight="700">E2</text>
+<line x1="675" y1="36" x2="675" y2="300" stroke="#C2453F" stroke-width="1.5" stroke-dasharray="3 2"/>
+<text x="672" y="18" text-anchor="end" font-size="8.5" fill="#A1302B" font-weight="700">E3</text>
+<rect x="242" y="310" width="22" height="7" rx="3.5" fill="#CFE0D5"/><text x="270" y="318" font-size="9" fill="#56655C">planeado (proposta v2)</text>
+<rect x="392" y="310" width="22" height="8" rx="4" fill="#1F5A44"/><text x="420" y="318" font-size="9" fill="#56655C">realizado</text>
+<text x="502" y="318" font-size="9" fill="#A1302B">E1 a E3: entregas</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 730 210" font-family="Plex, 'IBM Plex Sans', sans-serif">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F5A44"/></marker></defs>
+  <!-- step 1 -->
+  <rect x="10" y="62" width="150" height="70" rx="12" fill="#E6F1F8" stroke="#0B5C8A"/>
+  <text x="85" y="86" text-anchor="middle" font-size="11" font-weight="700" fill="#0B5C8A">Cidadão reporta</text>
+  <text x="85" y="102" text-anchor="middle" font-size="9.5" fill="#16231C">ocorrência «pendente»</text>
+  <text x="85" y="117" text-anchor="middle" font-size="9" fill="#56655C">+ notificação (médio/cheio)</text>
+  <line x1="162" y1="97" x2="212" y2="97" stroke="#1F5A44" stroke-width="2" marker-end="url(#a)"/>
+  <!-- step 2 -->
+  <rect x="216" y="62" width="160" height="70" rx="12" fill="#FBEFD9" stroke="#E8A93A"/>
+  <text x="296" y="86" text-anchor="middle" font-size="11" font-weight="700" fill="#7A4E00">Operador valida</text>
+  <text x="296" y="102" text-anchor="middle" font-size="9.5" fill="#16231C">Aprovar: estado do contentor</text>
+  <text x="296" y="116" text-anchor="middle" font-size="9.5" fill="#16231C">passa ao estado reportado</text>
+  <text x="296" y="150" text-anchor="middle" font-size="9" fill="#56655C">Rejeitar: estado mantém-se</text>
+  <line x1="378" y1="97" x2="428" y2="97" stroke="#1F5A44" stroke-width="2" marker-end="url(#a)"/>
+  <!-- states -->
+  <circle cx="470" cy="97" r="36" fill="#E4EEE7" stroke="#2F9E5A" stroke-width="2"/>
+  <text x="470" y="101" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1E6B3C">Disponível</text>
+  <circle cx="555" cy="40" r="30" fill="#FBEFD9" stroke="#E8A93A" stroke-width="2"/>
+  <text x="555" y="44" text-anchor="middle" font-size="10.5" font-weight="700" fill="#7A4E00">Médio</text>
+  <circle cx="555" cy="160" r="30" fill="#F8E5E2" stroke="#C2453F" stroke-width="2"/>
+  <text x="555" y="164" text-anchor="middle" font-size="10.5" font-weight="700" fill="#A1302B">Cheio</text>
+  <line x1="500" y1="78" x2="528" y2="58" stroke="#1F5A44" stroke-width="1.5" marker-end="url(#a)"/>
+  <line x1="500" y1="116" x2="528" y2="140" stroke="#1F5A44" stroke-width="1.5" marker-end="url(#a)"/>
+  <line x1="555" y1="72" x2="555" y2="128" stroke="#1F5A44" stroke-width="1.5" marker-end="url(#a)"/>
+  <!-- collection -->
+  <path d="M585,160 C660,160 660,97 510,97" stroke="#153C2E" stroke-width="2" fill="none" stroke-dasharray="5 3" marker-end="url(#a)"/>
+  <text x="654" y="124" text-anchor="start" font-size="9.5" font-weight="700" fill="#153C2E">«Recolhido»</text>
+  <text x="654" y="137" text-anchor="start" font-size="9" fill="#56655C">operador</text>
+  <text x="470" y="200" text-anchor="middle" font-size="9" fill="#56655C">Cada mudança de estado fica em historico_contentores, com data e hora.</text>
+</svg>
